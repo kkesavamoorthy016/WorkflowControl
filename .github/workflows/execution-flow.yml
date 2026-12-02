@@ -75,3 +75,12 @@ jobs:
         run: ls
       - name: Deploy
         run: echo "Deploying..."
+
+  report:
+    needs: [lint, deploy]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Display run failed
+        run: |
+          echo "Lint job status: ${{ needs.lint.result }}"
+          echo "Deploy job status: ${{ needs.deploy.result }}"
