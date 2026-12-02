@@ -1,5 +1,5 @@
 #This workflow is triggered on push to the main branch. It runs linting, testing, building, and deployment jobs in sequence. If any job fails, it will report the failure status of the lint and deploy jobs.
-name: Website Deployment
+name: old Website Deployment
 on:
   push:
     branches:
